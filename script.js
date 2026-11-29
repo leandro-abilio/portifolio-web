@@ -53,6 +53,46 @@ if ('IntersectionObserver' in window) {
   sections.forEach(s => observer.observe(s));
 }
 
+// ===== Animação de entrada ao rolar =====
+// Só ativa com JS e sem "reduzir movimento"; caso contrário o conteúdo
+// aparece direto, sem esconder nada.
+const revealSelectors = [
+  '.stats__list',
+  '.section__head',
+  '.project-card',
+  '.about p',
+  '.timeline__item',
+  '.education__item',
+  '.skills__group',
+  '.skills__now',
+  '.contact__text',
+  '.contact__links',
+];
+
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (!reduceMotion && 'IntersectionObserver' in window) {
+  const revealEls = document.querySelectorAll(revealSelectors.join(','));
+
+  revealEls.forEach(el => {
+    // escalonamento leve entre irmãos (ex.: cards da mesma grade)
+    const siblings = [...el.parentElement.children].filter(c => c.matches(revealSelectors.join(',')));
+    const index = Math.min(siblings.indexOf(el), 3);
+    el.style.setProperty('--reveal-delay', `${index * 90}ms`);
+    el.classList.add('reveal');
+  });
+
+  const revealObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      obs.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+
+  revealEls.forEach(el => revealObserver.observe(el));
+}
+
 // ===== Ano no footer =====
 document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -62,12 +102,14 @@ const terminalBody = document.getElementById('terminalBody');
 
 const lines = [
   { type: 'cmd', text: 'whoami' },
-  { type: 'out', text: 'leandro_abilio — dev python · ex-química industrial' },
+  { type: 'out', text: 'leandro_abilio — dev python, ex-química' },
   { type: 'cmd', text: 'cat foco.txt' },
   { type: 'out', text: 'visão computacional · bioinformática · IA local' },
+  { type: 'cmd', text: 'ls projetos/' },
+  { type: 'out', text: 'chamada-facial  protein-translator  redteam-agent' },
 ];
 
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 
 function renderStatic() {
   terminalBody.innerHTML = lines.map(l => {
@@ -86,7 +128,7 @@ async function typeLine(el, text, speed = 28) {
 }
 
 async function runTerminal() {
-  if (prefersReducedMotion) {
+  if (reduceMotion) {
     renderStatic();
     return;
   }

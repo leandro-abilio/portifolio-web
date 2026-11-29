@@ -53,6 +53,24 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="hero__text">
+      <p class="hero__status"><span class="hero__status-dot" aria-hidden="true"></span>Aberto a estágio e vagas júnior</p>
+      <h1 class="hero__title">Leandro Abilio</h1>
+      <p class="hero__role">Desenvolvedor Python <span>·</span> Química &amp; Biotecnologia</p>
+      <p class="hero__subtitle">
+        Instrutor técnico no SENAI e estudante de ADS. Uso Python para resolver problemas
+        de áreas que conheço por dentro: presença em sala de aula com visão computacional,
+        análise de sequências genéticas e automação com IA local.
+      </p>
+      <div class="hero__cta">
+        <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+        <a href="#contato" class="btn btn--ghost">Fale comigo</a>
+        <!-- TODO: salve o currículo como cv-leandro-abilio.pdf na raiz do repositório e descomente:
+        <a href="cv-leandro-abilio.pdf" class="btn btn--ghost" download>Baixar CV</a>
+        -->
+      </div>
+    </div>
+
     <div class="hero__terminal" aria-hidden="true">
       <div class="terminal__bar">
         <span class="terminal__dot terminal__dot--red"></span>
@@ -62,21 +80,28 @@
       </div>
       <div class="terminal__body" id="terminalBody"></div>
     </div>
+  </section>
 
-    <h1 class="hero__title">Leandro Abilio</h1>
-    <p class="hero__role">Desenvolvedor Python <span>·</span> Química &amp; Biotecnologia</p>
-    <p class="hero__subtitle">
-      Instrutor técnico no SENAI e estudante de ADS. Uso Python para resolver problemas
-      de áreas que conheço por dentro: presença em sala de aula com visão computacional,
-      análise de sequências genéticas e automação com IA local.
-    </p>
-    <div class="hero__cta">
-      <a href="#projetos" class="btn btn--primary">Ver projetos</a>
-      <a href="#contato" class="btn btn--ghost">Fale comigo</a>
-      <!-- TODO: salve o currículo como cv-leandro-abilio.pdf na raiz do repositório e descomente:
-      <a href="cv-leandro-abilio.pdf" class="btn btn--ghost" download>Baixar CV</a>
-      -->
-    </div>
+  <!-- NÚMEROS -->
+  <section class="stats" aria-label="Em números">
+    <ul class="stats__list">
+      <li class="stats__item">
+        <strong>4</strong>
+        <span>turmas técnicas formadas no SENAI</span>
+      </li>
+      <li class="stats__item">
+        <strong>90%</strong>
+        <span>rendimento médio das turmas de Biotecnologia</span>
+      </li>
+      <li class="stats__item">
+        <strong>4</strong>
+        <span>projetos em Python publicados no GitHub</span>
+      </li>
+      <li class="stats__item">
+        <strong>300+</strong>
+        <span>candidatos na seleção SENAI/Vale em que fui aprovado</span>
+      </li>
+    </ul>
   </section>
 
   <!-- PROJETOS -->
@@ -210,7 +235,7 @@
   </section>
 
   <!-- SOBRE -->
-  <section class="section" id="sobre">
+  <section class="section section--band" id="sobre">
     <div class="section__head">
       <span class="eyebrow">$ cat sobre.md</span>
       <h2>Sobre mim</h2>
@@ -299,7 +324,7 @@
   </section>
 
   <!-- FORMAÇÃO -->
-  <section class="section" id="formacao">
+  <section class="section section--band" id="formacao">
     <div class="section__head">
       <span class="eyebrow">$ cat formacao.txt</span>
       <h2>Formação</h2>
@@ -399,11 +424,11 @@
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19 3.4-8.5 6.1a1 1 0 0 1-1.18 0L3 7.4V19h18V7.4ZM3.5 6l8.5 6.1L20.5 6h-17Z"/></svg>
         leandroabiliosilva@gmail.com
       </a>
-      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener" class="contact__link">
+      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener" class="contact__link" aria-label="LinkedIn: leandro-abilio-silva">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-        linkedin.com/in/leandro-abilio-silva
+        in/leandro-abilio-silva
       </a>
-      <a href="https://github.com/LeandroSnR" target="_blank" rel="noopener" class="contact__link">
+      <a href="https://github.com/LeandroSnR" target="_blank" rel="noopener" class="contact__link" aria-label="GitHub: LeandroSnR">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.25.8-.57v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.5 5.65 18.35.5 12 .5Z"/></svg>
         github.com/LeandroSnR
       </a>
