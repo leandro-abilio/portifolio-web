@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#232a35" stroke-width="2"/>
+  <text x="15" y="45" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="36" font-weight="700" fill="#7c9eff">L</text>
+  <circle cx="44" cy="42" r="5" fill="#ffb86b"/>
+</svg>

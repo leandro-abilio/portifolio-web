@@ -3,56 +3,209 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leandro Abilio — Em transição para Tecnologia</title>
-<meta name="description" content="Portfólio de Leandro Abilio, profissional de indústria e qualidade em transição de carreira para Análise e Desenvolvimento de Sistemas.">
+<title>Leandro Abilio — Desenvolvedor Python | Química &amp; Biotecnologia</title>
+<meta name="description" content="Portfólio de Leandro Abilio: desenvolvedor Python com background em Química Industrial e Biotecnologia. Projetos de visão computacional, bioinformática e agentes de IA locais.">
+<meta name="theme-color" content="#0d1117">
+<link rel="canonical" href="https://leandrosnr.github.io/portifolio-web/">
+
+<!-- Open Graph / compartilhamento em LinkedIn, WhatsApp etc. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://leandrosnr.github.io/portifolio-web/">
+<meta property="og:title" content="Leandro Abilio — Desenvolvedor Python">
+<meta property="og:description" content="Da química industrial para o código: visão computacional, bioinformática e agentes de IA locais em Python.">
+<meta property="og:image" content="https://leandrosnr.github.io/portifolio-web/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cartão do portfólio de Leandro Abilio, desenvolvedor Python">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="noise"></div>
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+<div class="noise" aria-hidden="true"></div>
 
 <header class="nav" id="top">
-  <a href="#top" class="nav__brand">leandro<span class="nav__brand-dot">.</span>abilio</a>
-  <nav class="nav__links">
+  <a href="#top" class="nav__brand" aria-label="Leandro Abilio — voltar ao topo">leandro<span class="nav__brand-dot">.</span>abilio</a>
+  <nav class="nav__links" id="navLinks" aria-label="Seções">
+    <a href="#projetos">projetos</a>
     <a href="#sobre">sobre</a>
     <a href="#experiencia">experiência</a>
-    <a href="#projetos">projetos</a>
+    <a href="#formacao">formação</a>
     <a href="#habilidades">habilidades</a>
     <a href="#contato">contato</a>
   </nav>
-  <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+  <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
     <span></span><span></span><span></span>
   </button>
 </header>
 
-<main>
+<main id="conteudo">
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__terminal" id="terminal">
+    <div class="hero__terminal" aria-hidden="true">
       <div class="terminal__bar">
         <span class="terminal__dot terminal__dot--red"></span>
         <span class="terminal__dot terminal__dot--yellow"></span>
         <span class="terminal__dot terminal__dot--green"></span>
-        <span class="terminal__title">leandro@transicao-de-carreira:~</span>
+        <span class="terminal__title">leandro@portfolio:~</span>
       </div>
       <div class="terminal__body" id="terminalBody"></div>
     </div>
 
-    <h1 class="hero__title">
-      Leandro Abilio
-    </h1>
+    <h1 class="hero__title">Leandro Abilio</h1>
+    <p class="hero__role">Desenvolvedor Python <span>·</span> Química &amp; Biotecnologia</p>
     <p class="hero__subtitle">
-      Da química e do laboratório de qualidade para a programação.
-      Instrutor técnico no SENAI, estudante de ADS, construindo a transição
-      um <code>git commit</code> por vez.
+      Instrutor técnico no SENAI e estudante de ADS. Uso Python para resolver problemas
+      de áreas que conheço por dentro: presença em sala de aula com visão computacional,
+      análise de sequências genéticas e automação com IA local.
     </p>
     <div class="hero__cta">
-      <a href="#experiencia" class="btn btn--primary">Minha trajetória</a>
-      <a href="#projetos" class="btn btn--ghost">Ver projetos</a>
+      <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+      <a href="#contato" class="btn btn--ghost">Fale comigo</a>
+      <!-- TODO: salve o currículo como cv-leandro-abilio.pdf na raiz do repositório e descomente:
+      <a href="cv-leandro-abilio.pdf" class="btn btn--ghost" download>Baixar CV</a>
+      -->
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section" id="projetos">
+    <div class="section__head">
+      <span class="eyebrow">$ ls ./projetos</span>
+      <h2>Projetos</h2>
+    </div>
+
+    <div class="projects">
+
+      <article class="project-card project-card--featured">
+        <div class="project-card__main">
+          <div class="project-card__top">
+            <span class="project-card__lang project-card__lang--py">Python</span>
+            <span class="project-card__badge">destaque</span>
+            <h3>Chamada Facial</h3>
+          </div>
+          <dl class="project-card__ps">
+            <dt>Problema</dt>
+            <dd>Fazer a chamada na mão consome tempo de aula e depende de lista em papel.</dd>
+            <dt>Solução</dt>
+            <dd>
+              Uma câmera na sala captura frames nos primeiros 15 minutos; um servidor
+              reconhece os rostos e marca a presença automaticamente. Frames nunca são
+              salvos — só os encodings faciais, com dados trafegando por rede privada.
+            </dd>
+          </dl>
+          <div class="project-card__tags">
+            <span>OpenCV</span>
+            <span>face_recognition</span>
+            <span>FastAPI</span>
+            <span>SQLite</span>
+            <span>Tailscale</span>
+          </div>
+          <a href="https://github.com/LeandroSnR/chamada-facial" target="_blank" rel="noopener" class="project-card__link">
+            <span>git clone</span> chamada-facial <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <figure class="arch" aria-label="Arquitetura: o PC da sala captura frames e envia ao servidor pela rede privada Tailscale; o servidor detecta e reconhece rostos e registra a presença no SQLite.">
+          <div class="arch__node">
+            <strong>PC da sala</strong>
+            <span>captura de frames</span>
+            <span>sem IA local</span>
+          </div>
+          <div class="arch__link"><span>Tailscale</span></div>
+          <div class="arch__node arch__node--accent">
+            <strong>Servidor</strong>
+            <span>FastAPI + OpenCV</span>
+            <span>reconhecimento facial</span>
+          </div>
+          <div class="arch__link"><span>grava</span></div>
+          <div class="arch__node">
+            <strong>SQLite</strong>
+            <span>histórico de presença</span>
+          </div>
+        </figure>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-card__lang project-card__lang--py">Python</span>
+          <h3>Protein Translator</h3>
+        </div>
+        <dl class="project-card__ps">
+          <dt>Problema</dt>
+          <dd>Traduzir DNA/RNA em proteína nos seis quadros de leitura à mão é lento e fácil de errar.</dd>
+          <dt>Solução</dt>
+          <dd>CLI que lê arquivos FASTA, gera a fita reverso-complementar e traduz os seis frames, com testes automatizados.</dd>
+        </dl>
+        <pre class="project-card__sample" aria-label="Exemplo de saída"><span>+1:</span> MAIVMGR*KGAR*
+<span>+2:</span> WPL*WAAERV
+<span>+3:</span> GHCNGPLKGC</pre>
+        <div class="project-card__tags">
+          <span>Bioinformática</span>
+          <span>FASTA</span>
+          <span>unittest</span>
+        </div>
+        <a href="https://github.com/LeandroSnR/protein-translator" target="_blank" rel="noopener" class="project-card__link">
+          <span>git clone</span> protein-translator <span aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-card__lang project-card__lang--ai">Python · IA</span>
+          <h3>Red Team Agent</h3>
+        </div>
+        <dl class="project-card__ps">
+          <dt>Problema</dt>
+          <dd>Um agente de IA com acesso a ferramentas pode agir fora do escopo autorizado.</dd>
+          <dt>Solução</dt>
+          <dd>
+            Agente 100% local (Ollama) com tool calling e um <em>scope guard</em> que valida
+            cada alvo antes de rodar nmap, whois ou subfinder — sem depender do modelo
+            “lembrar” de checar.
+          </dd>
+        </dl>
+        <div class="project-card__tags">
+          <span>Ollama</span>
+          <span>Tool calling</span>
+          <span>Segurança</span>
+        </div>
+        <a href="https://github.com/LeandroSnR/redteam-agent" target="_blank" rel="noopener" class="project-card__link">
+          <span>git clone</span> redteam-agent <span aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__top">
+          <span class="project-card__lang project-card__lang--py">Python</span>
+          <h3>Sistema Bancário</h3>
+        </div>
+        <dl class="project-card__ps">
+          <dt>Problema</dt>
+          <dd>Código de estudo que cresce num arquivo só fica difícil de manter e testar.</dd>
+          <dt>Solução</dt>
+          <dd>Simulação bancária organizada em camadas — models, controllers e banco de dados — com pasta de testes.</dd>
+        </dl>
+        <div class="project-card__tags">
+          <span>POO</span>
+          <span>Arquitetura em camadas</span>
+        </div>
+        <a href="https://github.com/LeandroSnR/bank_system_py" target="_blank" rel="noopener" class="project-card__link">
+          <span>git clone</span> bank_system_py <span aria-hidden="true">→</span>
+        </a>
+      </article>
+
     </div>
   </section>
 
@@ -64,23 +217,22 @@
     </div>
     <div class="about">
       <p>
-        Minha trajetória começou na indústria: técnico em Eletrotécnica, depois bacharel
-        em Química Industrial, passando por laboratório de controle de qualidade e hoje
-        atuando como instrutor técnico no SENAI, formando turmas de Biotecnologia e
-        Eletrotécnica.
+        Comecei na indústria: técnico em Eletrotécnica pela formação SENAI/Vale, depois
+        bacharel em Química Industrial, laboratório de controle de qualidade e, hoje,
+        instrutor técnico no SENAI formando turmas de Biotecnologia e Eletrotécnica.
       </p>
       <p>
-        Ao longo desse caminho, percebi que a parte do trabalho que mais me engajava era
-        organizar processos, montar planilhas e dashboards para acompanhar indicadores,
-        e resolver problemas de forma estruturada. Foi esse padrão que me levou a decidir
-        migrar pra Análise e Desenvolvimento de Sistemas: troquei o PDCA do chão de fábrica
-        pelo ciclo de aprender, codar e testar.
+        Em todos esses lugares, a parte do trabalho que mais me prendia era a mesma:
+        organizar processos, montar planilhas e dashboards de indicadores e resolver
+        problemas de forma estruturada. Foi isso que me levou para Análise e
+        Desenvolvimento de Sistemas — troquei o PDCA do chão de fábrica pelo ciclo de
+        planejar, codar e testar.
       </p>
       <p>
-        Hoje sigo trabalhando no SENAI enquanto curso ADS e construo projetos próprios em
-        Python e C. Ainda estou no começo da programação, mas trago comigo disciplina técnica,
-        rotina de documentação e a experiência de quem já treinou gente e bateu meta — só que
-        agora aplicada a um problema novo.
+        Hoje construo projetos em Python que unem as duas pontas: visão computacional
+        aplicada à sala de aula, bioinformática e agentes de IA rodando localmente. Trago
+        da indústria a disciplina técnica, o hábito de documentar e a experiência de quem
+        já treinou turmas e bateu meta.
       </p>
     </div>
   </section>
@@ -100,14 +252,13 @@
           <h3>Instrutor de Aprendizagem Industrial Técnica</h3>
           <span class="timeline__company">SENAI-ES</span>
           <p>
-            Planejamento e execução de disciplinas técnicas para turmas de Biotecnologia
-            e, desde 2025, também Eletrotécnica — validando atuação em duas frentes técnicas
-            diferentes.
+            Planejo e conduzo disciplinas técnicas para turmas de Biotecnologia e, desde
+            2025, também de Eletrotécnica.
           </p>
           <ul class="timeline__highlights">
-            <li>4 turmas técnicas formadas, com rendimento médio de 90% (IDAP) em Biotecnologia e 86% em Eletrotécnica</li>
-            <li>Selecionado para desenvolver curso de aprendizagem básica em Química em parceria com FINDES e Sindiquímicos (2025)</li>
-            <li>Avaliador técnico do SAEP em viagens estaduais, com acompanhamento de indicadores via Excel e Power BI</li>
+            <li>4 turmas técnicas formadas, com rendimento médio de 90% em Biotecnologia e 86% em Eletrotécnica</li>
+            <li>Selecionado para desenvolver um curso de aprendizagem básica em Química em parceria com a FINDES e o Sindiquímicos (2025)</li>
+            <li>Avaliador técnico do SAEP, a avaliação de desempenho da educação profissional do SENAI, em viagens pelo estado — com acompanhamento de indicadores em Excel e Power BI</li>
           </ul>
         </div>
       </article>
@@ -123,7 +274,7 @@
           </p>
           <ul class="timeline__highlights">
             <li>Promovido de estagiário a assistente em menos de 2 semanas</li>
-            <li>Co-desenvolveu método interno de análise que eliminou a compra de novos equipamentos</li>
+            <li>Co-desenvolvi um método interno de análise que eliminou a compra de novos equipamentos</li>
           </ul>
         </div>
       </article>
@@ -147,68 +298,36 @@
     </div>
   </section>
 
-  <!-- PROJETOS -->
-  <section class="section" id="projetos">
+  <!-- FORMAÇÃO -->
+  <section class="section" id="formacao">
     <div class="section__head">
-      <span class="eyebrow">$ ls ./projetos</span>
-      <h2>Projetos</h2>
+      <span class="eyebrow">$ cat formacao.txt</span>
+      <h2>Formação</h2>
     </div>
 
-    <div class="projects">
-
-      <article class="project-card">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--py">Python</span>
-          <h3>Sistema Bancário</h3>
+    <ul class="education">
+      <li class="education__item">
+        <!-- TODO: preencher instituição e previsão de conclusão -->
+        <span class="education__period">em andamento</span>
+        <div>
+          <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
         </div>
-        <p>
-          Simulação de um sistema bancário em Python, com estrutura separada em models,
-          controllers e camada de banco de dados — meu primeiro contato organizando código
-          em arquitetura, em vez de tudo num único arquivo.
-        </p>
-        <div class="project-card__tags">
-          <span>Python</span>
-          <span>POO</span>
-          <span>Arquitetura em camadas</span>
+      </li>
+      <li class="education__item">
+        <!-- TODO: preencher instituição e ano de conclusão (cobre o período entre 2017 e 2021) -->
+        <span class="education__period">concluído</span>
+        <div>
+          <h3>Bacharelado em Química Industrial</h3>
         </div>
-        <a href="https://github.com/LeandroSnR/bank_system_py" target="_blank" rel="noopener" class="project-card__link">
-          <span>git clone</span> bank_system_py →
-        </a>
-      </article>
-
-      <article class="project-card">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--c">C</span>
-          <h3>Controle de Estoque</h3>
+      </li>
+      <li class="education__item">
+        <span class="education__period">2015 — 2017</span>
+        <div>
+          <h3>Técnico em Eletrotécnica</h3>
+          <span class="education__school">SENAI · formação especializada SENAI/Vale</span>
         </div>
-        <p>
-          Sistema para controlar o estoque de um depósito, escrito em C com uma versão em
-          Python também no repositório. Foco em manipulação de dados e lógica estruturada
-          sem as facilidades de linguagens mais "amigáveis".
-        </p>
-        <div class="project-card__tags">
-          <span>C</span>
-          <span>Python</span>
-          <span>Lógica estruturada</span>
-        </div>
-        <a href="https://github.com/LeandroSnR/stock-control-c" target="_blank" rel="noopener" class="project-card__link">
-          <span>git clone</span> stock-control-c →
-        </a>
-      </article>
-
-      <article class="project-card project-card--next">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--next">próximo</span>
-          <h3>Em construção</h3>
-        </div>
-        <p>
-          Este espaço é reservado de propósito. Conforme eu for avançando no curso e fazendo
-          novos projetos, eles entram aqui.
-        </p>
-        <span class="project-card__link project-card__link--disabled">aguardando commits...</span>
-      </article>
-
-    </div>
+      </li>
+    </ul>
   </section>
 
   <!-- HABILIDADES -->
@@ -224,34 +343,44 @@
         <ul>
           <li>Python</li>
           <li>C</li>
+          <li>SQL (SQLite)</li>
           <li>HTML &amp; CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="skills__group">
+        <h3>Python na prática</h3>
+        <ul>
+          <li>FastAPI</li>
+          <li>OpenCV</li>
+          <li>face_recognition</li>
+          <li>unittest</li>
+          <li>LLMs locais (Ollama)</li>
+          <li>Tool calling</li>
         </ul>
       </div>
       <div class="skills__group">
         <h3>Ferramentas</h3>
         <ul>
           <li>Git &amp; GitHub</li>
-          <li>VS Code</li>
-          <li>Terminal / Linux básico</li>
+          <li>Linux / terminal</li>
+          <li>Tailscale</li>
+          <li>Power BI</li>
+          <li>Excel</li>
         </ul>
       </div>
       <div class="skills__group">
-        <h3>Em estudo agora</h3>
+        <h3>Da indústria para o código</h3>
         <ul>
-          <li>Lógica de programação avançada</li>
-          <li>Estrutura de dados</li>
-          <li>Banco de dados</li>
-        </ul>
-      </div>
-      <div class="skills__group">
-        <h3>Da indústria, aplicado à tech</h3>
-        <ul>
-          <li>Excel &amp; Power BI</li>
-          <li>PDCA &amp; 5S</li>
-          <li>Documentação e padronização</li>
+          <li>Controle de qualidade</li>
+          <li>PDCA · 5S · Kaizen</li>
+          <li>Documentação técnica</li>
+          <li>Biotecnologia</li>
+          <li>Ensino técnico</li>
         </ul>
       </div>
     </div>
+    <p class="skills__now"><span>$ estudando agora:</span> estrutura de dados · banco de dados relacional</p>
   </section>
 
   <!-- CONTATO -->
@@ -261,26 +390,22 @@
       <h2>Vamos conversar</h2>
     </div>
     <p class="contact__text">
-      Estou em transição de carreira, mas já com experiência real de mercado. Aberto a
-      conversar sobre oportunidades de estágio, projetos, ou trocar ideia com quem também
-      está migrando para tech.
+      Aberto a oportunidades de estágio e vagas júnior em desenvolvimento Python, dados
+      ou automação — especialmente onde química, biotecnologia ou indústria se encontram
+      com tecnologia.
     </p>
     <div class="contact__links">
       <a href="mailto:leandroabiliosilva@gmail.com" class="contact__link">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19 3.4-8.5 6.1a1 1 0 0 1-1.18 0L3 7.4V19h18V7.4ZM3.5 6l8.5 6.1L20.5 6h-17Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19 3.4-8.5 6.1a1 1 0 0 1-1.18 0L3 7.4V19h18V7.4ZM3.5 6l8.5 6.1L20.5 6h-17Z"/></svg>
         leandroabiliosilva@gmail.com
       </a>
-      <a href="tel:+5527996351651" class="contact__link">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1.1-.24c1.2.5 2.5.8 3.9.8a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.2a1 1 0 0 1 1 1c0 1.4.3 2.7.8 3.9a1 1 0 0 1-.24 1.1L6.6 10.8Z"/></svg>
-        (27) 99635-1651
+      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener" class="contact__link">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        linkedin.com/in/leandro-abilio-silva
       </a>
       <a href="https://github.com/LeandroSnR" target="_blank" rel="noopener" class="contact__link">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.25.8-.57v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.25.8-.57v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.5 5.65 18.35.5 12 .5Z"/></svg>
         github.com/LeandroSnR
-      </a>
-      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener" class="contact__link">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-        linkedin.com/in/leandro-abilio-silva
       </a>
     </div>
   </section>
@@ -288,7 +413,10 @@
 </main>
 
 <footer class="footer">
-  <p>feito por Leandro Abilio · <span id="year"></span></p>
+  <p>
+    feito à mão com HTML, CSS e JS por Leandro Abilio · <span id="year">2026</span> ·
+    <a href="https://github.com/LeandroSnR/portifolio-web" target="_blank" rel="noopener">código-fonte</a>
+  </p>
 </footer>
 
 <script src="script.js"></script>
