@@ -2,7 +2,7 @@
 
 Portfólio pessoal de **Leandro Abilio**, desenvolvedor Python com background em Química Industrial e Biotecnologia.
 
-🔗 **Online:** https://leandrosnr.github.io/portifolio-web/
+🔗 **Online:** https://leandro-abilio.github.io/portifolio-web/
 
 ![Prévia do portfólio](og-image.png)
 
@@ -43,4 +43,4 @@ Publicado via **GitHub Pages** a partir da branch `main`.
 ## Contato
 
 - LinkedIn: [leandro-abilio-silva](https://www.linkedin.com/in/leandro-abilio-silva)
-- GitHub: [@LeandroSnR](https://github.com/LeandroSnR)
+- GitHub: [@leandro-abilio](https://github.com/leandro-abilio)
