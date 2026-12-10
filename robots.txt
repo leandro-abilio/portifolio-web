@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leandro-abilio.github.io/portifolio-web/sitemap.xml

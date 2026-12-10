@@ -1,15 +1,28 @@
+// ===== Preferências do usuário =====
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const smallScreen = window.matchMedia('(max-width: 760px)');
+const desktopScreen = window.matchMedia('(min-width: 761px)');
+
 // ===== Menu mobile =====
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 
-function setMenu(open) {
+function setMenu(open, { focusFirst = false } = {}) {
   navLinks.classList.toggle('is-open', open);
   navToggle.setAttribute('aria-expanded', String(open));
   navToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  // trava o scroll da página enquanto o menu está aberto
+  document.body.classList.toggle('menu-open', open);
+
+  if (open && focusFirst) {
+    const firstLink = navLinks.querySelector('a');
+    if (firstLink) firstLink.focus();
+  }
 }
 
 navToggle.addEventListener('click', () => {
-  setMenu(!navLinks.classList.contains('is-open'));
+  const willOpen = !navLinks.classList.contains('is-open');
+  setMenu(willOpen, { focusFirst: willOpen });
 });
 
 navLinks.querySelectorAll('a').forEach(link => {
@@ -31,6 +44,17 @@ document.addEventListener('click', (e) => {
   setMenu(false);
 });
 
+// Se a tela virar desktop com o menu aberto, fecha (e devolve o foco se ele estava no menu).
+function closeMenuOnDesktop(event) {
+  if (!event.matches || !navLinks.classList.contains('is-open')) return;
+  const focusWasInMenu = navLinks.contains(document.activeElement);
+  setMenu(false);
+  if (focusWasInMenu) navToggle.focus();
+}
+
+if (desktopScreen.addEventListener) desktopScreen.addEventListener('change', closeMenuOnDesktop);
+else desktopScreen.addListener(closeMenuOnDesktop);
+
 // ===== Link ativo no menu conforme a seção visível =====
 const navAnchors = [...navLinks.querySelectorAll('a[href^="#"]')];
 const sections = navAnchors
@@ -44,7 +68,7 @@ if ('IntersectionObserver' in window) {
       navAnchors.forEach(a => {
         const active = a.getAttribute('href') === `#${entry.target.id}`;
         a.classList.toggle('is-active', active);
-        if (active) a.setAttribute('aria-current', 'true');
+        if (active) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');
       });
     });
@@ -60,16 +84,17 @@ const revealSelectors = [
   '.stats__list',
   '.section__head',
   '.project-card',
+  '.projects__more',
   '.about p',
+  '.facts',
   '.timeline__item',
   '.education__item',
   '.skills__group',
-  '.skills__now',
+  '.now__item',
   '.contact__text',
+  '.contact__actions',
   '.contact__links',
 ];
-
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!reduceMotion && 'IntersectionObserver' in window) {
   const revealEls = document.querySelectorAll(revealSelectors.join(','));
@@ -94,7 +119,70 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
 }
 
 // ===== Ano no footer =====
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// ===== CV: só aparece quando o PDF existir =====
+// PREENCHER (dono): suba cv-leandro-abilio.pdf na raiz do repositório.
+// Em file:// o fetch falha de propósito e os botões continuam ocultos.
+const cvLinks = document.querySelectorAll('[data-cv]');
+if (cvLinks.length) {
+  fetch('cv-leandro-abilio.pdf', { method: 'HEAD' })
+    .then((response) => {
+      if (!response.ok) return;
+      cvLinks.forEach(link => { link.hidden = false; });
+    })
+    .catch(() => { /* mantém oculto */ });
+}
+
+// ===== Copiar e-mail =====
+const copyButton = document.querySelector('[data-copy-email]');
+const copyFeedback = document.getElementById('copyFeedback');
+let copyFeedbackTimer;
+
+async function copyEmail(email) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    await navigator.clipboard.writeText(email);
+    return true;
+  }
+
+  // Fallback para navegadores sem Clipboard API (ou fora de HTTPS).
+  const field = document.createElement('textarea');
+  field.value = email;
+  field.setAttribute('readonly', '');
+  field.style.position = 'fixed';
+  field.style.opacity = '0';
+  document.body.appendChild(field);
+  field.select();
+  const copied = document.execCommand('copy');
+  field.remove();
+  return copied;
+}
+
+function showCopyFeedback(message) {
+  if (!copyFeedback) return;
+  copyFeedback.textContent = message;
+  window.clearTimeout(copyFeedbackTimer);
+  copyFeedbackTimer = window.setTimeout(() => { copyFeedback.textContent = ''; }, 4000);
+}
+
+if (copyButton) {
+  copyButton.addEventListener('click', async () => {
+    const email = copyButton.dataset.copyEmail;
+    try {
+      const copied = await copyEmail(email);
+      if (copied) {
+        showCopyFeedback('E-mail copiado!');
+      } else {
+        window.location.href = `mailto:${email}`;
+        showCopyFeedback('Não foi possível copiar. Abrindo o app de e-mail…');
+      }
+    } catch (error) {
+      window.location.href = `mailto:${email}`;
+      showCopyFeedback('Não foi possível copiar. Abrindo o app de e-mail…');
+    }
+  });
+}
 
 // ===== Efeito de terminal digitando =====
 // O terminal é decorativo (aria-hidden): o mesmo conteúdo está no texto do hero.
@@ -109,8 +197,6 @@ const lines = [
   { type: 'out', text: 'chamada-facial  protein-translator  redteam-agent' },
 ];
 
-
-
 function renderStatic() {
   terminalBody.innerHTML = lines.map(l => {
     if (l.type === 'cmd') return `<div><span class="prompt">$</span> ${l.text}</div>`;
@@ -120,7 +206,7 @@ function renderStatic() {
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-async function typeLine(el, text, speed = 28) {
+async function typeLine(el, text, speed) {
   for (let i = 0; i <= text.length; i++) {
     el.textContent = text.slice(0, i);
     await sleep(speed);
@@ -128,13 +214,15 @@ async function typeLine(el, text, speed = 28) {
 }
 
 async function runTerminal() {
-  if (reduceMotion) {
+  // Estático no mobile e com movimento reduzido: sem CLS e sem prender a atenção.
+  if (reduceMotion || smallScreen.matches) {
     renderStatic();
     return;
   }
 
   terminalBody.innerHTML = '';
 
+  // Velocidades curtas: a animação inteira termina em menos de 4s.
   for (const line of lines) {
     const row = document.createElement('div');
 
@@ -146,13 +234,13 @@ async function runTerminal() {
       row.appendChild(prompt);
       row.appendChild(typed);
       terminalBody.appendChild(row);
-      await typeLine(typed, line.text);
-      await sleep(250);
+      await typeLine(typed, line.text, 18);
+      await sleep(150);
     } else {
       row.className = 'out';
       terminalBody.appendChild(row);
-      await typeLine(row, line.text, 14);
-      await sleep(350);
+      await typeLine(row, line.text, 8);
+      await sleep(200);
     }
   }
 

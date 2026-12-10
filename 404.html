@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>404 — comando não encontrado | Leandro Abilio</title>
+<meta name="description" content="A página que você procurou não existe neste portfólio. Volte para o diretório raiz.">
+<style>
+  /* Página 404 autocontida: funciona em qualquer caminho do GitHub Pages,
+     sem depender de assets relativos. */
+  :root {
+    color-scheme: dark;
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #232a35;
+    --text: #e6e8eb;
+    --dim: #9aa8b4;
+    --accent: #7c9eff;
+    --warm: #ffb86b;
+    --green: #7ee2a8;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+    --sans: "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+    background:
+      linear-gradient(rgba(154, 168, 180, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(154, 168, 180, 0.045) 1px, transparent 1px),
+      var(--bg);
+    background-size: 40px 40px, 40px 40px, 100% 100%;
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.6;
+  }
+  .shell {
+    width: min(100%, 640px);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1rem;
+    background: #131822;
+    border-bottom: 1px solid var(--border);
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .dot--red { background: #ff5f56; }
+  .dot--yellow { background: #ffbd2e; }
+  .dot--green { background: #27c93f; }
+  .bar span:last-child {
+    margin-left: 0.5rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--dim);
+  }
+  .body { padding: 2rem 1.75rem 2.25rem; font-family: var(--mono); }
+  .line { margin: 0 0 0.4rem; font-size: 0.85rem; color: var(--dim); }
+  .line .prompt { color: var(--accent); }
+  .line .cmd { color: var(--text); }
+  h1 {
+    margin: 1.25rem 0 0.75rem;
+    font-size: clamp(1.4rem, 5vw, 1.9rem);
+    line-height: 1.25;
+  }
+  h1 .err { color: var(--warm); }
+  .out {
+    margin: 0 0 0.35rem;
+    font-size: 0.9rem;
+    color: var(--dim);
+    max-width: 46ch;
+  }
+  .out strong { color: var(--text); font-weight: 500; }
+  .btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.25rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #0d1117;
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .btn:hover { background: #93acff; }
+  .hint {
+    margin: 1.25rem 0 0;
+    font-size: 0.75rem;
+    color: var(--dim);
+  }
+  .hint code {
+    color: var(--green);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.05em 0.4em;
+  }
+  .cursor {
+    display: inline-block;
+    width: 7px;
+    height: 1em;
+    background: var(--warm);
+    vertical-align: -2px;
+    animation: blink 1s step-end infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .cursor { animation: none; }
+  }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main class="shell">
+  <div class="bar" aria-hidden="true">
+    <span class="dot dot--red"></span>
+    <span class="dot dot--yellow"></span>
+    <span class="dot dot--green"></span>
+    <span>leandro@portfolio:~</span>
+  </div>
+  <div class="body">
+    <p class="line"><span class="prompt">$</span> <span class="cmd">cd /pagina-que-voce-procurava</span></p>
+    <p class="line">bash: cd: /pagina-que-voce-procurava: <span aria-hidden="true">no such file or directory</span></p>
+    <h1><span class="err">404</span> — comando não encontrado</h1>
+    <p class="out">A página que você procurou não existe, mudou de lugar ou foi removida.</p>
+    <p class="out">Nada de pânico: é só voltar para o <strong>diretório raiz</strong>.</p>
+    <p class="line" style="margin-top:1.25rem"><span class="prompt">$</span> <span class="cursor" aria-hidden="true"></span></p>
+    <a class="btn" href="https://leandro-abilio.github.io/portifolio-web/">cd ~/portifolio-web →</a>
+    <p class="hint">dica: o menu do site também funciona com <code>Esc</code> e clique fora.</p>
+  </div>
+</main>
+</body>
+</html>
