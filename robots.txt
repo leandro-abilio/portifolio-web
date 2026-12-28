@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leandro-abilio.github.io/portifolio-web/sitemap.xml
+Sitemap: https://abilio.dev.br/sitemap.xml
