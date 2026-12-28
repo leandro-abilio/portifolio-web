@@ -81,6 +81,7 @@
 
 <section id="software" class="largura">
   <h2>Software</h2>
+  <p class="resumo">Ferramentas ligadas às aulas que eu dou.</p>
 
   <article class="principal">
     <div>
@@ -100,33 +101,37 @@
     </div>
   </article>
 
+  <article class="principal invertido">
+    <div>
+      <h3>Quadro Digital</h3>
+      <p class="resumo">O código do professor, ao vivo, na tela de cada aluno.</p>
+      <p>Duas extensões do VS Code ligam o editor de quem ensina ao editor da turma. O professor pode congelar a tela, esconder o código enquanto a turma pensa ou transmitir só um trecho. O aluno vê a linha em que a explicação está.</p>
+      <p>A rede da escola bloqueava a conexão entre os computadores. A versão atual usa só HTTPS e funcionou nessa mesma rede.</p>
+      <p class="tecnica">JavaScript, API do VS Code, Node.js, Firebase</p>
+      <p class="acoes">
+        <a class="botao" href="https://marketplace.visualstudio.com/items?itemName=leandro-abilio.quadro-professor">Instalar no VS Code</a>
+        <a class="botao vazado" href="https://github.com/legacy-leandro-abilio/quadro-digital">Ver o código</a>
+      </p>
+    </div>
+    <div class="telas">
+      <img class="tela-larga" src="img/quadro-digital.webp" width="1240" height="1020" alt="Tela do aluno no Quadro Digital, com um programa em Python e a linha explicada em destaque">
+    </div>
+  </article>
+
   <div class="projetos">
     <article>
-      <h3>Quadro Digital</h3>
-      <p>Duas extensões do VS Code que levam o código do professor, ao vivo, para o editor de cada aluno. Dá para congelar a tela, esconder o código enquanto a turma pensa e transmitir só um trecho. Funciona na rede local ou só com HTTPS, para passar por redes escolares restritas.</p>
-      <p class="tecnica">JavaScript, API do VS Code, Firebase</p>
-      <p class="links"><a href="https://marketplace.visualstudio.com/items?itemName=leandro-abilio.quadro-professor">Instalar pelo Marketplace</a> <a href="https://github.com/legacy-leandro-abilio/quadro-digital">Ver o código</a></p>
-    </article>
-    <article>
       <h3>Chamada Facial</h3>
-      <p>Registro de presença por reconhecimento facial. O computador da sala só captura; um servidor na rede privada reconhece os rostos. As imagens da câmera são descartadas, e o projeto documenta os cuidados com a LGPD.</p>
+      <p>Registra a presença por reconhecimento facial, para devolver à aula o tempo da chamada. O computador da sala só captura, e um servidor na rede privada reconhece os rostos. As imagens são descartadas, e o projeto documenta os cuidados com a LGPD.</p>
       <p class="tecnica">Python, FastAPI, OpenCV, SQLite. Em desenvolvimento.</p>
       <p class="links"><a href="https://github.com/leandro-abilio/chamada-facial">Ver o código</a></p>
     </article>
     <article>
-      <h3>Bolão da Mega Sena</h3>
-      <p>Sistema web para organizar um bolão do começo ao pagamento: escolha das dezenas, cobrança por PIX, envio do comprovante e painel de administração com login e conferência.</p>
-      <p class="tecnica">Next.js, TypeScript, Prisma, Tailwind CSS. Em desenvolvimento.</p>
-      <p class="links"><a href="https://github.com/leandro-abilio/bolao-mega-sena">Ver o código</a></p>
-    </article>
-    <article>
       <h3>Protein Translator</h3>
-      <p>Traduz sequências de DNA e RNA em proteínas nos seis quadros de leitura, a partir de arquivos FASTA. Junta a formação em química com programação e tem testes automatizados.</p>
-      <p class="tecnica">Python, unittest</p>
+      <p>Traduz DNA e RNA em proteínas nos seis quadros de leitura, a partir de arquivos FASTA. Aproxima a programação de uma área em que também dou aula, a Biotecnologia.</p>
+      <p class="tecnica">Python, com testes automatizados</p>
       <p class="links"><a href="https://github.com/leandro-abilio/protein-translator">Ver o código</a></p>
     </article>
   </div>
-  <p class="mais">Há também um <a href="https://github.com/leandro-abilio/redteam-agent">agente de IA local para testes de segurança autorizados</a> e outros estudos no <a href="https://github.com/leandro-abilio?tab=repositories">meu GitHub</a>.</p>
 </section>
 
 <section id="ensino" class="faixa">
@@ -152,11 +157,11 @@
       </div>
       <div>
         <h3>Resultados</h3>
-        <p>Quatro turmas técnicas formadas, com rendimento médio de 90% em Biotecnologia e 86% em Eletrotécnica.</p>
+        <p>Quatro turmas técnicas formadas e 90% de aprovação no SAEP, com planos de recuperação e acompanhamento individual.</p>
       </div>
       <div>
         <h3>Avaliação</h3>
-        <p>Avaliação técnica do SAEP, a prova de desempenho da educação profissional, com indicadores em Excel e Power BI.</p>
+        <p>Participação na avaliação técnica do SAEP, o sistema de avaliação da educação profissional, e indicadores das turmas em Excel e Power BI.</p>
       </div>
     </div>
   </div>
@@ -176,29 +181,31 @@
         <li>
           <p class="quando">set. 2021 a fev. 2022</p>
           <h4>Assistente de Laboratório de Controle de Qualidade, Hintz Cosmetics</h4>
-          <p>Análises físico-químicas com 100% de conformidade regulatória e um método interno, criado em equipe, que evitou a compra de novos equipamentos.</p>
+          <p>Análises físico-químicas para liberar lotes e investigação de causa raiz. Um método interno para o teste de viscosidade evitou a compra de um equipamento caro.</p>
         </li>
         <li>
           <p class="quando">ago. 2015 a ago. 2017</p>
           <h4>Jovem Aprendiz em Eletrotécnica, Vale S.A.</h4>
-          <p>Formação técnica SENAI/Vale, em seleção com mais de 300 candidatos. Prática em eletrônica de potência, pneumática e CLPs, com 5S, PDCA e Kaizen.</p>
+          <p>Formação técnica SENAI/Vale, em seleção com mais de 300 candidatos. Suporte à manutenção de painéis, motores e sistemas de potência, com 5S no dia a dia.</p>
         </li>
       </ol>
     </div>
     <div>
       <h3>Formação</h3>
       <ul class="simples">
-        <li><strong>Análise e Desenvolvimento de Sistemas</strong>, tecnologia, em andamento</li>
-        <li><strong>Química Industrial</strong>, bacharelado</li>
-        <li><strong>Eletrotécnica</strong>, técnico, SENAI/Vale, 2015 a 2017</li>
+        <li><strong>Análise e Desenvolvimento de Sistemas</strong>, tecnologia, Estácio, em andamento</li>
+        <li><strong>Educação Profissional e Tecnológica</strong>, pós-graduação, SENAI CETIQT, 2024</li>
+        <li><strong>Química Industrial</strong>, bacharelado, IFES, 2022</li>
+        <li><strong>Eletrotécnica</strong>, técnico, SENAI, 2017</li>
       </ul>
       <h3>Com o que trabalho</h3>
       <dl class="ferramentas">
         <dt>Linguagens</dt><dd>Python, TypeScript, JavaScript, SQL, C</dd>
-        <dt>Web</dt><dd>React, Next.js, FastAPI, Prisma, Tailwind CSS</dd>
+        <dt>Web</dt><dd>React, Next.js, Node.js, FastAPI</dd>
         <dt>Dados</dt><dd>PostgreSQL, SQLite, MongoDB, Firebase, Power BI</dd>
         <dt>IA e visão</dt><dd>OpenCV, face_recognition, Ollama</dd>
         <dt>Entrega</dt><dd>Git, GitHub Actions, testes automatizados, Linux</dd>
+        <dt>Idioma</dt><dd>Inglês avançado</dd>
       </dl>
     </div>
   </div>
@@ -208,7 +215,7 @@
 <footer id="contato" class="quadro contato">
   <div class="largura">
     <h2>Vamos conversar</h2>
-    <p class="intro">Converso sobre vagas em desenvolvimento de software e projetos de ensino de tecnologia. Se o seu problema mistura os dois, melhor ainda.</p>
+    <p class="intro">Converso sobre vagas em desenvolvimento de software e projetos de ensino de tecnologia. Se o seu problema mistura os dois, melhor ainda. Moro na Grande Vitória, no Espírito Santo.</p>
     <p class="email"><a href="mailto:leandroabiliosilva@gmail.com">leandroabiliosilva@gmail.com</a></p>
     <p class="acoes">
       <button class="botao" type="button" data-copiar="leandroabiliosilva@gmail.com">Copiar e-mail</button>

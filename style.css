@@ -82,11 +82,13 @@ section .acoes{margin-top:1.6rem}
 .telas img{width:calc(50% - .5rem);max-width:15.5rem;border-radius:1.1rem;border:5px solid var(--tinta)}
 .telas img+img{margin-top:2.5rem}
 
+.telas .tela-larga{width:100%;max-width:none;border-radius:.6rem}
+.principal.invertido{margin-top:clamp(4rem,8vw,6rem)}
+
 .projetos{display:grid;gap:2.5rem 4rem;margin-top:clamp(4rem,8vw,6rem)}
 .projetos article{border-top:3px solid var(--quadro);padding-top:1.1rem;display:flex;flex-direction:column}
 .projetos h3{margin-bottom:.6rem}
 .links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-weight:650}
-.mais{margin-top:3rem;max-width:44rem}
 
 .faixa{background:var(--leve)}
 .ensino-topo{display:grid;gap:2.5rem;align-items:center;margin-top:2rem}
@@ -121,6 +123,8 @@ section .acoes{margin-top:1.6rem}
 @media (min-width:58rem){
   .abertura{grid-template-columns:1.15fr 1fr}
   .principal,.ensino-topo{grid-template-columns:1fr 1.05fr;gap:4rem}
+  .invertido{grid-template-columns:1.05fr 1fr}
+  .invertido .telas{order:-1}
   .colunas{grid-template-columns:1.2fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
