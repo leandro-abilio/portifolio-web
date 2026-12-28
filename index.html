@@ -2,616 +2,230 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="dark">
-<title>Leandro Abilio — Desenvolvedor Python | Química &amp; Biotecnologia</title>
-<meta name="description" content="Portfólio de Leandro Abilio: desenvolvedor Python com background em Química Industrial e Biotecnologia. Projetos de visão computacional, bioinformática e agentes de IA locais.">
-<meta name="author" content="Leandro Abilio">
-<meta name="theme-color" content="#0d1117">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leandro Abilio: software e ensino de tecnologia</title>
+<meta name="description" content="Portfólio de Leandro Abilio: Flux Code, Quadro Digital e outros projetos de software, livros abertos de programação e experiência em ensino técnico e indústria.">
+<meta name="author" content="Leandro Abilio Silva">
+<meta name="theme-color" content="#0b4f49">
 <link rel="canonical" href="https://leandro-abilio.github.io/portifolio-web/">
-
-<!-- Open Graph / compartilhamento em LinkedIn, WhatsApp etc. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Leandro Abilio">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://leandro-abilio.github.io/portifolio-web/">
-<meta property="og:title" content="Leandro Abilio — Desenvolvedor Python">
-<meta property="og:description" content="Da química industrial para o código: visão computacional, bioinformática e agentes de IA locais em Python.">
+<meta property="og:title" content="Leandro Abilio: software e ensino de tecnologia">
+<meta property="og:description" content="Projetos de software, livros abertos de programação e experiência em ensino técnico e indústria.">
 <meta property="og:image" content="https://leandro-abilio.github.io/portifolio-web/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cartão do portfólio de Leandro Abilio, desenvolvedor Python">
+<meta property="og:image:alt" content="Leandro Abilio. Faço software e ensino a fazer.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Leandro Abilio — Desenvolvedor Python">
-<meta name="twitter:description" content="Da química industrial para o código: visão computacional, bioinformática e agentes de IA locais em Python.">
-<meta name="twitter:image" content="https://leandro-abilio.github.io/portifolio-web/og-image.png">
-<meta name="twitter:image:alt" content="Cartão do portfólio de Leandro Abilio, desenvolvedor Python">
-
-<!-- Dados estruturados: somente informações reais publicadas no site. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Leandro Abilio",
-  "jobTitle": "Desenvolvedor Python",
+  "name": "Leandro Abilio Silva",
   "url": "https://leandro-abilio.github.io/portifolio-web/",
   "email": "mailto:leandroabiliosilva@gmail.com",
-  "sameAs": [
-    "https://github.com/leandro-abilio",
-    "https://www.linkedin.com/in/leandro-abilio-silva"
-  ]
+  "knowsAbout": ["Desenvolvimento de software", "Ensino de programação", "TypeScript", "Python", "Banco de dados"],
+  "sameAs": ["https://github.com/leandro-abilio", "https://www.linkedin.com/in/leandro-abilio-silva"]
 }
 </script>
-
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fontes/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-
-<!-- Pendências fora desta versão (sem dados reais ou fora do escopo):
-     versão em inglês, depoimentos, certificações, screenshots/demos dos projetos,
-     fontes auto-hospedadas, manifest/PWA, analytics, view transitions e count-up
-     das estatísticas. -->
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+<header class="quadro">
+  <nav class="menu largura" aria-label="Seções">
+    <a href="#software">Software</a>
+    <a href="#ensino">Ensino</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#contato">Contato</a>
+  </nav>
 
-<div class="noise" aria-hidden="true"></div>
+  <div class="abertura largura">
+    <div>
+      <h1>Leandro Abilio</h1>
+      <p class="frase">Faço software e ensino a fazer.</p>
+      <p class="intro">Passei pela indústria, pelo laboratório e pela sala de aula. Hoje crio ferramentas para problemas que conheço de perto e ensino programação e banco de dados no nível técnico.</p>
+      <p class="acoes">
+        <a class="botao" href="cv-leandro-abilio.pdf" download>Baixar currículo</a>
+        <a class="botao vazado" href="#contato">Falar comigo</a>
+      </p>
+    </div>
 
-<header class="nav" id="top">
-  <div class="nav__inner">
-    <a href="#top" class="nav__brand" aria-label="Leandro Abilio — voltar ao topo">leandro<span class="nav__brand-dot">.</span>abilio</a>
-    <nav class="nav__links" id="navLinks" aria-label="Seções">
-      <a href="#projetos">projetos</a>
-      <a href="#sobre">sobre</a>
-      <a href="#experiencia">experiência</a>
-      <a href="#formacao">formação</a>
-      <a href="#habilidades">habilidades</a>
-      <a href="#contato">contato</a>
-    </nav>
-    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
+    <svg class="fluxo" viewBox="0 0 460 476" role="group" aria-label="Fluxograma: escolha software ou ensino para ir à seção certa">
+      <g class="fios" aria-hidden="true">
+        <path class="tronco" pathLength="1" d="M230 48V88"/>
+        <path class="ramo ramo-s" pathLength="1" d="M120 143H92V236"/>
+        <path class="ramo ramo-e" pathLength="1" d="M340 143H368V236"/>
+        <path class="ramo ramo-s volta" pathLength="1" d="M92 292V326H230V354"/>
+        <path class="ramo ramo-e volta" pathLength="1" d="M368 292V326H230V354"/>
+        <path class="tronco" pathLength="1" d="M230 406V432"/>
+      </g>
+      <g class="fixo">
+        <rect x="172" y="8" width="116" height="40" rx="20"/><text x="230" y="34">Início</text>
+        <path d="M230 88 340 143 230 198 120 143Z"/><text x="230" y="138">O que você</text><text x="230" y="159">procura?</text>
+        <rect x="180" y="432" width="100" height="38" rx="19"/><text x="230" y="457">Fim</text>
+      </g>
+      <a href="#software" class="no no-s"><rect class="alvo" x="4" y="196" width="176" height="100"/><rect class="rotulo" x="50" y="190" width="84" height="28" rx="14"/><text class="rotulo-t" x="92" y="209">software</text><rect class="caixa" x="8" y="236" width="168" height="56" rx="7"/><text x="92" y="270">Ver projetos</text></a>
+      <a href="#ensino" class="no no-e"><rect class="alvo" x="280" y="196" width="176" height="100"/><rect class="rotulo" x="332" y="190" width="72" height="28" rx="14"/><text class="rotulo-t" x="368" y="209">ensino</text><rect class="caixa" x="284" y="236" width="168" height="56" rx="7"/><text x="368" y="270">Ver livros e aulas</text></a>
+      <a href="#contato" class="no no-c"><path class="caixa" d="M144 354H334L316 406H126Z"/><text x="230" y="386">Escrever para mim</text></a>
+    </svg>
   </div>
 </header>
 
 <main id="conteudo" tabindex="-1">
 
-  <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__text">
-      <p class="hero__status"><span class="hero__status-dot" aria-hidden="true"></span>Aberto a estágio e vagas júnior</p>
-      <!-- PREENCHER: localização (cidade/UF) e modelo de trabalho, se quiser exibir no hero. -->
-      <h1 class="hero__title" id="hero-title">Leandro Abilio</h1>
-      <p class="hero__role">Desenvolvedor Python <span aria-hidden="true">·</span> Química &amp; Biotecnologia</p>
-      <p class="hero__subtitle">
-        Instrutor técnico no SENAI e estudante de ADS. Uso Python para resolver problemas
-        de áreas que conheço por dentro: visão computacional na sala de aula, bioinformática
-        e IA local.
+<section id="software" class="largura">
+  <h2>Software</h2>
+  <p class="resumo">Ferramentas ligadas às aulas que eu dou.</p>
+
+  <article class="principal">
+    <div>
+      <h3>Flux Code</h3>
+      <p class="resumo">Um aplicativo de celular que executa fluxogramas.</p>
+      <p>Muitos alunos chegam ao curso sem prática de teclado, e as ferramentas de fluxograma executável são feitas para computador. No Flux Code, a pessoa monta o programa tocando em blocos, roda passo a passo e vê as variáveis mudarem.</p>
+      <p>O mesmo fluxograma vira código em Portugol, Python e C++. Os 365 testes automatizados incluem rodar o Python e o C++ gerados e comparar os resultados.</p>
+      <p class="tecnica">TypeScript, React, PWA que funciona sem internet, Vitest, GitHub Actions</p>
+      <p class="acoes">
+        <a class="botao" href="https://abilio-devs.github.io/flux-code/">Abrir o Flux Code</a>
+        <a class="botao vazado" href="https://github.com/abilio-devs/flux-code">Ver o código</a>
       </p>
-      <div class="hero__cta">
-        <a href="#projetos" class="btn btn--primary">Ver projetos</a>
-        <a href="#contato" class="btn btn--ghost">Fale comigo</a>
-        <!-- PREENCHER (dono): suba cv-leandro-abilio.pdf na raiz do repositório.
-             O botão aparece sozinho quando o arquivo existir (ver script.js). -->
-        <a href="cv-leandro-abilio.pdf" class="btn btn--ghost" download data-cv hidden>Baixar CV</a>
+    </div>
+    <div class="telas">
+      <img src="img/flux-code-fluxo.webp" width="720" height="1480" alt="Tela do Flux Code com o fluxograma que calcula a média de duas notas">
+      <img src="img/flux-code-codigo.webp" width="720" height="1480" alt="Tela do Flux Code com o mesmo fluxograma convertido em código Python">
+    </div>
+  </article>
+
+  <article class="principal invertido">
+    <div>
+      <h3>Quadro Digital</h3>
+      <p class="resumo">O código do professor, ao vivo, na tela de cada aluno.</p>
+      <p>Duas extensões do VS Code ligam o editor de quem ensina ao editor da turma. O professor pode congelar a tela, esconder o código enquanto a turma pensa ou transmitir só um trecho. O aluno vê a linha em que a explicação está.</p>
+      <p>A rede da escola bloqueava a conexão entre os computadores. A versão atual usa só HTTPS e funcionou nessa mesma rede.</p>
+      <p class="tecnica">JavaScript, API do VS Code, Node.js, Firebase</p>
+      <p class="acoes">
+        <a class="botao" href="https://marketplace.visualstudio.com/items?itemName=leandro-abilio.quadro-professor">Instalar no VS Code</a>
+        <a class="botao vazado" href="https://github.com/legacy-leandro-abilio/quadro-digital">Ver o código</a>
+      </p>
+    </div>
+    <div class="telas">
+      <img class="tela-larga" src="img/quadro-digital.webp" width="1240" height="1020" alt="Tela do aluno no Quadro Digital, com um programa em Python e a linha explicada em destaque">
+    </div>
+  </article>
+
+  <div class="projetos">
+    <article>
+      <h3>Chamada Facial</h3>
+      <p>Registra a presença por reconhecimento facial, para devolver à aula o tempo da chamada. O computador da sala só captura, e um servidor na rede privada reconhece os rostos. As imagens são descartadas, e o projeto documenta os cuidados com a LGPD.</p>
+      <p class="tecnica">Python, FastAPI, OpenCV, SQLite. Em desenvolvimento.</p>
+      <p class="links"><a href="https://github.com/leandro-abilio/chamada-facial">Ver o código</a></p>
+    </article>
+    <article>
+      <h3>Protein Translator</h3>
+      <p>Traduz DNA e RNA em proteínas nos seis quadros de leitura, a partir de arquivos FASTA. Aproxima a programação de uma área em que também dou aula, a Biotecnologia.</p>
+      <p class="tecnica">Python, com testes automatizados</p>
+      <p class="links"><a href="https://github.com/leandro-abilio/protein-translator">Ver o código</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="ensino" class="faixa">
+  <div class="largura">
+    <h2>Ensino</h2>
+    <div class="ensino-topo">
+      <div>
+        <h3>Livros abertos para o curso técnico</h3>
+        <p class="resumo">Três livros e um caderno de apoio, com mais de 1.200 páginas, para ler no celular ou em PDF.</p>
+        <p>O conteúdo vai da lógica de programação ao projeto de conclusão. Os capítulos trazem prática, código para baixar e exercícios. A licença permite que outros professores usem e adaptem o material.</p>
+        <p class="acoes"><a class="botao" href="https://abilio-devs.github.io/dds-material-didatico/">Ler os livros</a></p>
+      </div>
+      <ul class="capas">
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/introdutorio/"><img src="img/livro-introdutorio.webp" width="450" height="613" alt="">Lógica, eletroeletrônica e banco de dados</a></li>
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/especifico1/"><img src="img/livro-especifico1.webp" width="450" height="613" alt="">Modelagem, aplicativos e internet das coisas</a></li>
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/inovacao/"><img src="img/livro-inovacao.webp" width="450" height="613" alt="">Inovação e projeto de conclusão</a></li>
+      </ul>
+    </div>
+    <div class="aulas">
+      <div>
+        <h3>Em sala</h3>
+        <p>Desde 2022, aulas técnicas no SENAI-ES em Biotecnologia, Eletrotécnica e, em 2026, Desenvolvimento de Sistemas, com lógica de programação e banco de dados.</p>
+      </div>
+      <div>
+        <h3>Resultados</h3>
+        <p>Quatro turmas técnicas formadas e 90% de aprovação no SAEP, com planos de recuperação e acompanhamento individual.</p>
+      </div>
+      <div>
+        <h3>Avaliação</h3>
+        <p>Participação na avaliação técnica do SAEP, o sistema de avaliação da educação profissional, e indicadores das turmas em Excel e Power BI.</p>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="hero__terminal" aria-hidden="true">
-      <div class="terminal__bar">
-        <span class="terminal__dot terminal__dot--red"></span>
-        <span class="terminal__dot terminal__dot--yellow"></span>
-        <span class="terminal__dot terminal__dot--green"></span>
-        <span class="terminal__title">leandro@portfolio:~</span>
-      </div>
-      <div class="terminal__body" id="terminalBody"></div>
+<section id="trajetoria" class="largura">
+  <h2>Trajetória</h2>
+  <div class="colunas">
+    <div>
+      <h3>Experiência</h3>
+      <ol class="linha">
+        <li>
+          <p class="quando">fev. 2022 até hoje</p>
+          <h4>Instrutor de Aprendizagem Industrial Técnica, SENAI-ES</h4>
+          <p>Planejamento e condução de disciplinas técnicas. Em 2025, desenvolvimento de um curso básico de Química em parceria com a FINDES e o Sindiquímicos.</p>
+        </li>
+        <li>
+          <p class="quando">set. 2021 a fev. 2022</p>
+          <h4>Assistente de Laboratório de Controle de Qualidade, Hintz Cosmetics</h4>
+          <p>Análises físico-químicas para liberar lotes e investigação de causa raiz. Um método interno para o teste de viscosidade evitou a compra de um equipamento caro.</p>
+        </li>
+        <li>
+          <p class="quando">ago. 2015 a ago. 2017</p>
+          <h4>Jovem Aprendiz em Eletrotécnica, Vale S.A.</h4>
+          <p>Formação técnica SENAI/Vale, em seleção com mais de 300 candidatos. Suporte à manutenção de painéis, motores e sistemas de potência, com 5S no dia a dia.</p>
+        </li>
+      </ol>
     </div>
-  </section>
-
-  <!-- NÚMEROS -->
-  <section class="stats" aria-label="Em números">
-    <ul class="stats__list">
-      <li class="stats__item">
-        <span class="stats__label">código</span>
-        <strong>4</strong>
-        <span>projetos em Python publicados no GitHub</span>
-      </li>
-      <li class="stats__item">
-        <span class="stats__label">ensino</span>
-        <strong>4</strong>
-        <span>turmas técnicas formadas no SENAI</span>
-      </li>
-      <li class="stats__item">
-        <span class="stats__label">ensino</span>
-        <strong>90%</strong>
-        <span>rendimento médio das turmas de Biotecnologia</span>
-      </li>
-      <li class="stats__item">
-        <span class="stats__label">seleção</span>
-        <strong>300+</strong>
-        <span>candidatos na seleção SENAI/Vale em que fui aprovado</span>
-      </li>
-    </ul>
-  </section>
-
-  <!-- PROJETOS -->
-  <section class="section" id="projetos" aria-labelledby="projetos-title">
-    <div class="section__head">
-      <span class="eyebrow">$ ls ./projetos</span>
-      <h2 id="projetos-title">Projetos</h2>
+    <div>
+      <h3>Formação</h3>
+      <ul class="simples">
+        <li><strong>Análise e Desenvolvimento de Sistemas</strong>, tecnologia, Estácio, em andamento</li>
+        <li><strong>Educação Profissional e Tecnológica</strong>, pós-graduação, SENAI CETIQT, 2024</li>
+        <li><strong>Química Industrial</strong>, bacharelado, IFES, 2022</li>
+        <li><strong>Eletrotécnica</strong>, técnico, SENAI, 2017</li>
+      </ul>
+      <h3>Com o que trabalho</h3>
+      <dl class="ferramentas">
+        <dt>Linguagens</dt><dd>Python, TypeScript, JavaScript, SQL, C</dd>
+        <dt>Web</dt><dd>React, Next.js, Node.js, FastAPI</dd>
+        <dt>Dados</dt><dd>PostgreSQL, SQLite, MongoDB, Firebase, Power BI</dd>
+        <dt>IA e visão</dt><dd>OpenCV, face_recognition, Ollama</dd>
+        <dt>Entrega</dt><dd>Git, GitHub Actions, testes automatizados, Linux</dd>
+        <dt>Idioma</dt><dd>Inglês avançado</dd>
+      </dl>
     </div>
-
-    <!-- PREENCHER: screenshots, GIFs ou demos reais dos projetos, quando existirem.
-         Não inventar imagens nem métricas de impacto. -->
-
-    <div class="projects">
-
-      <article class="project-card project-card--featured">
-        <div class="project-card__main">
-          <div class="project-card__top">
-            <span class="project-card__lang project-card__lang--py">Python</span>
-            <span class="project-card__badge">destaque</span>
-            <h3><a class="project-card__title-link" href="https://github.com/leandro-abilio/chamada-facial">Chamada Facial</a></h3>
-          </div>
-          <dl class="project-card__ps">
-            <dt>Problema</dt>
-            <dd>Fazer a chamada na mão consome tempo de aula e depende de lista em papel.</dd>
-            <dt>Solução</dt>
-            <dd>
-              Uma câmera na sala captura frames nos primeiros 15 minutos; um servidor
-              reconhece os rostos e marca a presença automaticamente. Frames nunca são
-              salvos — só os encodings faciais, com dados trafegando por rede privada.
-            </dd>
-          </dl>
-          <div class="project-card__tags">
-            <span>OpenCV</span>
-            <span>face_recognition</span>
-            <span>FastAPI</span>
-            <span>SQLite</span>
-            <span>Tailscale</span>
-          </div>
-          <div class="project-card__links">
-            <a href="https://github.com/leandro-abilio/chamada-facial" target="_blank" rel="noopener" class="project-card__link">
-              <span>git clone</span> chamada-facial <span aria-hidden="true">→</span>
-              <span class="sr-only">(abre em nova aba)</span>
-              <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-            </a>
-            <a href="https://github.com/leandro-abilio/chamada-facial" target="_blank" rel="noopener" class="project-card__link project-card__link--gh">
-              Ver no GitHub <span aria-hidden="true">→</span>
-              <span class="sr-only">(abre em nova aba)</span>
-              <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <figure class="arch" aria-label="Arquitetura: o PC da sala captura frames e envia ao servidor pela rede privada Tailscale; o servidor detecta e reconhece rostos e registra a presença no SQLite.">
-          <div class="arch__node">
-            <strong>PC da sala</strong>
-            <span>captura de frames</span>
-            <span>sem IA local</span>
-          </div>
-          <div class="arch__link"><span>Tailscale</span></div>
-          <div class="arch__node arch__node--accent">
-            <strong>Servidor</strong>
-            <span>FastAPI + OpenCV</span>
-            <span>reconhecimento facial</span>
-          </div>
-          <div class="arch__link"><span>grava</span></div>
-          <div class="arch__node">
-            <strong>SQLite</strong>
-            <span>histórico de presença</span>
-          </div>
-        </figure>
-      </article>
-
-      <article class="project-card">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--py">Python</span>
-          <h3><a class="project-card__title-link" href="https://github.com/leandro-abilio/protein-translator">Protein Translator</a></h3>
-        </div>
-        <dl class="project-card__ps">
-          <dt>Problema</dt>
-          <dd>Traduzir DNA/RNA em proteína nos seis quadros de leitura à mão é lento e fácil de errar.</dd>
-          <dt>Solução</dt>
-          <dd>CLI que lê arquivos FASTA, gera a fita reverso-complementar e traduz os seis frames, com testes automatizados.</dd>
-        </dl>
-        <pre class="project-card__sample" aria-label="Exemplo de saída"><span>+1:</span> MAIVMGR*KGAR*
-<span>+2:</span> WPL*WAAERV
-<span>+3:</span> GHCNGPLKGC</pre>
-        <div class="project-card__tags">
-          <span>Bioinformática</span>
-          <span>FASTA</span>
-          <span>unittest</span>
-        </div>
-        <div class="project-card__links">
-          <a href="https://github.com/leandro-abilio/protein-translator" target="_blank" rel="noopener" class="project-card__link">
-            <span>git clone</span> protein-translator <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-          <a href="https://github.com/leandro-abilio/protein-translator" target="_blank" rel="noopener" class="project-card__link project-card__link--gh">
-            Ver no GitHub <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--ai">Python · IA</span>
-          <h3><a class="project-card__title-link" href="https://github.com/leandro-abilio/redteam-agent">Red Team Agent</a></h3>
-        </div>
-        <dl class="project-card__ps">
-          <dt>Problema</dt>
-          <dd>Um agente de IA com acesso a ferramentas pode agir fora do escopo autorizado.</dd>
-          <dt>Solução</dt>
-          <dd>
-            Agente 100% local (Ollama) com tool calling e um <em>scope guard</em> que valida
-            cada alvo antes de rodar nmap, whois ou subfinder — sem depender do modelo
-            “lembrar” de checar.
-          </dd>
-        </dl>
-        <div class="project-card__tags">
-          <span>Ollama</span>
-          <span>Tool calling</span>
-          <span>Segurança</span>
-        </div>
-        <div class="project-card__links">
-          <a href="https://github.com/leandro-abilio/redteam-agent" target="_blank" rel="noopener" class="project-card__link">
-            <span>git clone</span> redteam-agent <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-          <a href="https://github.com/leandro-abilio/redteam-agent" target="_blank" rel="noopener" class="project-card__link project-card__link--gh">
-            Ver no GitHub <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-card__top">
-          <span class="project-card__lang project-card__lang--py">Python</span>
-          <h3><a class="project-card__title-link" href="https://github.com/leandro-abilio/bank_system_py">Sistema Bancário</a></h3>
-        </div>
-        <dl class="project-card__ps">
-          <dt>Problema</dt>
-          <dd>Código de estudo que cresce num arquivo só fica difícil de manter e testar.</dd>
-          <dt>Solução</dt>
-          <dd>Simulação bancária organizada em camadas — models, controllers e banco de dados — com pasta de testes.</dd>
-        </dl>
-        <div class="project-card__tags">
-          <span>POO</span>
-          <span>Arquitetura em camadas</span>
-        </div>
-        <div class="project-card__links">
-          <a href="https://github.com/leandro-abilio/bank_system_py" target="_blank" rel="noopener" class="project-card__link">
-            <span>git clone</span> bank_system_py <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-          <a href="https://github.com/leandro-abilio/bank_system_py" target="_blank" rel="noopener" class="project-card__link project-card__link--gh">
-            Ver no GitHub <span aria-hidden="true">→</span>
-            <span class="sr-only">(abre em nova aba)</span>
-            <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-        </div>
-      </article>
-
-    </div>
-
-    <p class="projects__more">
-      <a href="https://github.com/leandro-abilio?tab=repositories" target="_blank" rel="noopener" class="projects__more-link">
-        Ver todos os repositórios no GitHub
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-    </p>
-  </section>
-
-  <!-- SOBRE -->
-  <section class="section section--band" id="sobre" aria-labelledby="sobre-title">
-    <div class="section__head">
-      <span class="eyebrow">$ cat sobre.md</span>
-      <h2 id="sobre-title">Sobre mim</h2>
-    </div>
-    <div class="about">
-      <div class="about__text">
-        <p>
-          Comecei na indústria: técnico em Eletrotécnica pela formação SENAI/Vale, depois
-          bacharel em Química Industrial, laboratório de controle de qualidade e, hoje,
-          instrutor técnico no SENAI formando turmas de Biotecnologia e Eletrotécnica.
-        </p>
-        <p>
-          Em todos esses lugares, a parte do trabalho que mais me prendia era a mesma:
-          organizar processos, montar planilhas e dashboards de indicadores e resolver
-          problemas de forma estruturada. Foi isso que me levou para Análise e
-          Desenvolvimento de Sistemas — troquei o PDCA do chão de fábrica pelo ciclo de
-          planejar, codar e testar.
-        </p>
-        <p>
-          Hoje construo projetos em Python que unem as duas pontas: visão computacional
-          aplicada à sala de aula, bioinformática e agentes de IA rodando localmente. Trago
-          da indústria a disciplina técnica, o hábito de documentar e a experiência de quem
-          já treinou turmas e bateu meta.
-        </p>
-      </div>
-
-      <aside class="facts" aria-label="Fatos rápidos">
-        <h3 class="facts__title">fatos rápidos</h3>
-        <dl>
-          <div class="facts__row">
-            <dt>disponibilidade</dt>
-            <dd>Aberto a estágio e vagas júnior</dd>
-          </div>
-          <div class="facts__row">
-            <dt>foco</dt>
-            <dd>Python · visão computacional · bioinformática · IA local</dd>
-          </div>
-          <div class="facts__row">
-            <dt>formação atual</dt>
-            <dd>Tecnólogo em ADS (em andamento)</dd>
-          </div>
-          <div class="facts__row">
-            <dt>experiência</dt>
-            <dd>Instrutor técnico no SENAI-ES desde Fev 2022</dd>
-          </div>
-          <!-- PREENCHER: localização, idiomas e modelo de trabalho, quando definidos. -->
-        </dl>
-      </aside>
-    </div>
-  </section>
-
-  <!-- EXPERIÊNCIA -->
-  <section class="section" id="experiencia" aria-labelledby="experiencia-title">
-    <div class="section__head">
-      <span class="eyebrow">$ cat experiencia.log</span>
-      <h2 id="experiencia-title">Experiência Profissional</h2>
-    </div>
-
-    <div class="timeline">
-
-      <article class="timeline__item">
-        <div class="timeline__period"><time datetime="2022-02">Fev 2022</time> — atual</div>
-        <div class="timeline__content">
-          <h3>Instrutor de Aprendizagem Industrial Técnica</h3>
-          <span class="timeline__company">SENAI-ES</span>
-          <p>
-            Planejo e conduzo disciplinas técnicas para turmas de Biotecnologia e, desde
-            2025, também de Eletrotécnica.
-          </p>
-          <ul class="timeline__highlights">
-            <li>4 turmas técnicas formadas, com rendimento médio de 90% em Biotecnologia e 86% em Eletrotécnica</li>
-            <li>Selecionado para desenvolver um curso de aprendizagem básica em Química em parceria com a FINDES e o Sindiquímicos (2025)</li>
-            <li>Avaliador técnico do SAEP, a avaliação de desempenho da educação profissional do SENAI, em viagens pelo estado — com acompanhamento de indicadores em Excel e Power BI</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="timeline__item">
-        <div class="timeline__period"><time datetime="2021-09">Set 2021</time> — <time datetime="2022-02">Fev 2022</time></div>
-        <div class="timeline__content">
-          <h3>Assistente de Laboratório de Controle de Qualidade</h3>
-          <span class="timeline__company">Hintz Cosmetics</span>
-          <p>
-            Análises físico-químicas (HPLC, pH, ponto de fusão, colorimetria) em matérias-primas
-            e produtos acabados, com 100% de conformidade regulatória.
-          </p>
-          <ul class="timeline__highlights">
-            <li>Promovido de estagiário a assistente em menos de 2 semanas</li>
-            <li>Co-desenvolvi um método interno de análise que eliminou a compra de novos equipamentos</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="timeline__item">
-        <div class="timeline__period"><time datetime="2015-08">Ago 2015</time> — <time datetime="2017-08">Ago 2017</time></div>
-        <div class="timeline__content">
-          <h3>Jovem Aprendiz — Técnico em Eletrotécnica</h3>
-          <span class="timeline__company">Vale S.A.</span>
-          <p>
-            Selecionado entre mais de 300 candidatos para a formação técnica especializada
-            SENAI/Vale. Capacitação prática em eletrônica de potência, hidráulica, pneumática e CLPs.
-          </p>
-          <ul class="timeline__highlights">
-            <li>Aplicação prática de 5S, PDCA e Kaizen em ambiente industrial de grande porte</li>
-            <li>Projeto final multidisciplinar (elétrica + mecânica) entregue dentro do prazo</li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- FORMAÇÃO -->
-  <section class="section section--band" id="formacao" aria-labelledby="formacao-title">
-    <div class="section__head">
-      <span class="eyebrow">$ cat formacao.txt</span>
-      <h2 id="formacao-title">Formação</h2>
-    </div>
-
-    <ul class="education">
-      <li class="education__item">
-        <span class="education__period">em andamento</span>
-        <div>
-          <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
-          <!-- PREENCHER: instituição e previsão de conclusão do ADS. -->
-        </div>
-      </li>
-      <li class="education__item">
-        <span class="education__period">concluído</span>
-        <div>
-          <h3>Bacharelado em Química Industrial</h3>
-          <!-- PREENCHER: instituição e ano de conclusão (cobre o período entre 2017 e 2021). -->
-        </div>
-      </li>
-      <li class="education__item">
-        <span class="education__period"><time datetime="2015">2015</time> — <time datetime="2017">2017</time></span>
-        <div>
-          <h3>Técnico em Eletrotécnica</h3>
-          <span class="education__school">SENAI · formação especializada SENAI/Vale</span>
-        </div>
-      </li>
-    </ul>
-    <!-- PREENCHER: certificações e cursos, quando houver (ex.: SENAI, Power BI, cursos de Python). -->
-  </section>
-
-  <!-- HABILIDADES -->
-  <section class="section" id="habilidades" aria-labelledby="habilidades-title">
-    <div class="section__head">
-      <span class="eyebrow">$ pip list</span>
-      <h2 id="habilidades-title">Habilidades</h2>
-    </div>
-
-    <div class="skills">
-      <div class="skills__group">
-        <h3>Linguagens</h3>
-        <ul>
-          <li>Python</li>
-          <li>C</li>
-          <li>SQL (SQLite)</li>
-          <li>HTML &amp; CSS</li>
-          <li>JavaScript</li>
-        </ul>
-      </div>
-      <div class="skills__group">
-        <h3>Python na prática</h3>
-        <ul>
-          <li>FastAPI</li>
-          <li>OpenCV</li>
-          <li>face_recognition</li>
-          <li>unittest</li>
-          <li>LLMs locais (Ollama)</li>
-          <li>Tool calling</li>
-        </ul>
-      </div>
-      <div class="skills__group">
-        <h3>Ferramentas</h3>
-        <ul>
-          <li>Git &amp; GitHub</li>
-          <li>Linux / terminal</li>
-          <li>Tailscale</li>
-          <li>Power BI</li>
-          <li>Excel</li>
-        </ul>
-      </div>
-      <div class="skills__group">
-        <h3>Da indústria para o código</h3>
-        <ul>
-          <li>Controle de qualidade</li>
-          <li>PDCA · 5S · Kaizen</li>
-          <li>Documentação técnica</li>
-          <li>Biotecnologia</li>
-          <li>Ensino técnico</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- AGORA -->
-  <section class="section section--band" id="agora" aria-labelledby="agora-title">
-    <div class="section__head">
-      <span class="eyebrow">$ cat agora.txt</span>
-      <h2 id="agora-title">Agora</h2>
-    </div>
-
-    <ul class="now">
-      <li class="now__item">
-        <span class="now__label">estudando</span>
-        <p>Tecnólogo em ADS · estrutura de dados · banco de dados relacional</p>
-      </li>
-      <li class="now__item">
-        <span class="now__label">construindo</span>
-        <p>Projetos em Python que unem visão computacional, bioinformática e IA local.</p>
-      </li>
-      <li class="now__item">
-        <span class="now__label">lecionando</span>
-        <p>Biotecnologia e Eletrotécnica no SENAI-ES.</p>
-      </li>
-    </ul>
-  </section>
-
-  <!-- CONTATO -->
-  <section class="section section--contact" id="contato" aria-labelledby="contato-title">
-    <div class="section__head">
-      <span class="eyebrow">$ ./contato.sh</span>
-      <h2 id="contato-title">Vamos conversar</h2>
-    </div>
-    <p class="contact__text">
-      Aberto a oportunidades de estágio e vagas júnior em desenvolvimento Python, dados
-      ou automação — especialmente onde química, biotecnologia ou indústria se encontram
-      com tecnologia.
-    </p>
-
-    <div class="contact__actions">
-      <a href="mailto:leandroabiliosilva@gmail.com" class="contact__link contact__link--mail">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19 3.4-8.5 6.1a1 1 0 0 1-1.18 0L3 7.4V19h18V7.4ZM3.5 6l8.5 6.1L20.5 6h-17Z"/></svg>
-        leandroabiliosilva@gmail.com
-      </a>
-      <button type="button" class="contact__copy" data-copy-email="leandroabiliosilva@gmail.com">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-        Copiar e-mail
-      </button>
-      <a href="cv-leandro-abilio.pdf" class="contact__link" download data-cv hidden>
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-        Baixar CV
-      </a>
-    </div>
-    <p class="contact__feedback" id="copyFeedback" role="status" aria-live="polite"></p>
-
-    <div class="contact__links contact__links--social">
-      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener" class="contact__link" aria-label="LinkedIn: leandro-abilio-silva">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-        in/leandro-abilio-silva
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-      <a href="https://github.com/leandro-abilio" target="_blank" rel="noopener" class="contact__link" aria-label="GitHub: leandro-abilio">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.25.8-.57v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.5 5.65 18.35.5 12 .5Z"/></svg>
-        github.com/leandro-abilio
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-    </div>
-  </section>
-
+  </div>
+</section>
 </main>
 
-<footer class="footer">
-  <div class="footer__inner">
-    <p class="footer__colophon">
-      feito à mão com HTML, CSS e JS por Leandro Abilio · <span id="year">2026</span>
+<footer id="contato" class="quadro contato">
+  <div class="largura">
+    <h2>Vamos conversar</h2>
+    <p class="intro">Converso sobre vagas em desenvolvimento de software e projetos de ensino de tecnologia. Se o seu problema mistura os dois, melhor ainda. Moro na Grande Vitória, no Espírito Santo.</p>
+    <p class="email"><a href="mailto:leandroabiliosilva@gmail.com">leandroabiliosilva@gmail.com</a></p>
+    <p class="acoes">
+      <button class="botao" type="button" data-copiar="leandroabiliosilva@gmail.com">Copiar e-mail</button>
+      <a class="botao vazado" href="https://www.linkedin.com/in/leandro-abilio-silva">LinkedIn</a>
+      <a class="botao vazado" href="https://github.com/leandro-abilio">GitHub</a>
+      <a class="botao vazado" href="cv-leandro-abilio.pdf" download>Baixar currículo</a>
     </p>
-    <nav class="footer__nav" aria-label="Links do rodapé">
-      <a href="https://github.com/leandro-abilio" target="_blank" rel="noopener">
-        GitHub
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-      <a href="https://www.linkedin.com/in/leandro-abilio-silva" target="_blank" rel="noopener">
-        LinkedIn
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-      <a href="mailto:leandroabiliosilva@gmail.com">e-mail</a>
-      <a href="cv-leandro-abilio.pdf" download data-cv hidden>CV</a>
-      <a href="https://github.com/leandro-abilio/portifolio-web" target="_blank" rel="noopener">
-        código-fonte
-        <span class="sr-only">(abre em nova aba)</span>
-        <svg class="icon-external" aria-hidden="true" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-      </a>
-      <a href="#top">voltar ao topo ↑</a>
-    </nav>
+    <p class="aviso" role="status" aria-live="polite"></p>
   </div>
 </footer>
-
 <script src="script.js" defer></script>
 </body>
 </html>
