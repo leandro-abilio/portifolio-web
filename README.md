@@ -2,7 +2,7 @@
 
 Site com os projetos de software, os livros e a experiência de ensino de **Leandro Abilio Silva**.
 
-**No ar:** https://leandro-abilio.github.io/portifolio-web/
+**No ar:** https://abilio.dev.br/
 
 ![Prévia do portfólio](og-image.png)
 
