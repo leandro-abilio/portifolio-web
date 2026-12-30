@@ -43,10 +43,11 @@
     <a href="#ensino">Ensino</a>
     <a href="#trajetoria">Trajetória</a>
     <a href="#contato">Contato</a>
+    <button class="abrir-aula" type="button" title="Amplia o texto e mostra um bloco por vez" hidden>Modo aula</button>
   </nav>
 
-  <div class="abertura largura">
-    <div>
+  <div class="abertura largura" data-aula="Abertura">
+    <div class="texto">
       <h1>Leandro Abilio</h1>
       <p class="frase">Faço software e ensino a fazer.</p>
       <p class="intro">Passei pela indústria, pelo laboratório e pela sala de aula. Hoje crio ferramentas para problemas que conheço de perto e ensino programação e banco de dados no nível técnico.</p>
@@ -58,22 +59,29 @@
 
     <svg class="fluxo" viewBox="0 0 460 476" role="group" aria-label="Fluxograma: escolha software ou ensino para ir à seção certa">
       <g class="fios" aria-hidden="true">
-        <path class="tronco" pathLength="1" d="M230 48V88"/>
+        <path class="tronco f-inicio" pathLength="1" d="M230 48V88"/>
         <path class="ramo ramo-s" pathLength="1" d="M120 143H92V236"/>
         <path class="ramo ramo-e" pathLength="1" d="M340 143H368V236"/>
         <path class="ramo ramo-s volta" pathLength="1" d="M92 292V326H230V354"/>
         <path class="ramo ramo-e volta" pathLength="1" d="M368 292V326H230V354"/>
-        <path class="tronco" pathLength="1" d="M230 406V432"/>
+        <path class="tronco f-fim" pathLength="1" d="M230 406V432"/>
       </g>
-      <g class="fixo">
-        <rect x="172" y="8" width="116" height="40" rx="20"/><text x="230" y="34">Início</text>
-        <path d="M230 88 340 143 230 198 120 143Z"/><text x="230" y="138">O que você</text><text x="230" y="159">procura?</text>
-        <rect x="180" y="432" width="100" height="38" rx="19"/><text x="230" y="457">Fim</text>
-      </g>
-      <a href="#software" class="no no-s"><rect class="alvo" x="4" y="196" width="176" height="100"/><rect class="rotulo" x="50" y="190" width="84" height="28" rx="14"/><text class="rotulo-t" x="92" y="209">software</text><rect class="caixa" x="8" y="236" width="168" height="56" rx="7"/><text x="92" y="270">Ver projetos</text></a>
-      <a href="#ensino" class="no no-e"><rect class="alvo" x="280" y="196" width="176" height="100"/><rect class="rotulo" x="332" y="190" width="72" height="28" rx="14"/><text class="rotulo-t" x="368" y="209">ensino</text><rect class="caixa" x="284" y="236" width="168" height="56" rx="7"/><text x="368" y="270">Ver livros e aulas</text></a>
-      <a href="#contato" class="no no-c"><path class="caixa" d="M144 354H334L316 406H126Z"/><text x="230" y="386">Escrever para mim</text></a>
+      <g class="fixo inicio" data-no="inicio"><rect class="alvo" x="136" y="-4" width="188" height="58"/><rect class="forma" x="150" y="6" width="160" height="42" rx="21"/><path class="tocar" d="M178 18V36L193 27Z"/><text x="230" y="33">Início</text></g>
+      <g class="fixo decisao" data-no="decisao"><path class="forma" d="M230 88 340 143 230 198 120 143Z"/><text x="230" y="138">O que você</text><text x="230" y="159">procura?</text></g>
+      <g class="fixo" data-no="fim"><rect class="forma" x="180" y="432" width="100" height="38" rx="19"/><text x="230" y="457">Fim</text></g>
+      <a href="#software" class="no no-s" data-no="software"><rect class="alvo" x="4" y="196" width="176" height="100"/><rect class="rotulo" x="50" y="190" width="84" height="28" rx="14"/><text class="rotulo-t" x="92" y="209">software</text><rect class="caixa" x="8" y="236" width="168" height="56" rx="7"/><text x="92" y="270">Ver projetos</text></a>
+      <a href="#ensino" class="no no-e" data-no="ensino"><rect class="alvo" x="280" y="196" width="176" height="100"/><rect class="rotulo" x="332" y="190" width="72" height="28" rx="14"/><text class="rotulo-t" x="368" y="209">ensino</text><rect class="caixa" x="284" y="236" width="168" height="56" rx="7"/><text x="368" y="270">Ver livros e aulas</text></a>
+      <a href="#contato" class="no no-c" data-no="contato"><path class="caixa" d="M144 354H334L316 406H126Z"/><text x="230" y="386">Escrever para mim</text></a>
+      <circle class="ficha" r="9" aria-hidden="true"/>
     </svg>
+
+    <div class="programa" hidden>
+      <details open>
+      <summary class="legenda"><span>O mesmo fluxograma em Python</span> <code class="memoria">procura = <b>?</b></code></summary>
+      <pre tabindex="0" aria-label="Código em Python"><code><span>procura = input("O que você procura? ")</span><span>if procura == "software":</span><span>    ver_projetos()</span><span>else:</span><span>    ver_livros_e_aulas()</span><span>escrever_para_mim()</span></code></pre>
+      </details>
+      <p class="console" role="status">Aperte Executar no fluxograma.</p>
+    </div>
   </div>
 </header>
 
@@ -83,7 +91,7 @@
   <h2>Software</h2>
   <p class="resumo">Ferramentas ligadas às aulas que eu dou.</p>
 
-  <article class="principal">
+  <article class="principal" data-aula="Flux Code">
     <div>
       <h3>Flux Code</h3>
       <p class="resumo">Um aplicativo de celular que executa fluxogramas.</p>
@@ -101,7 +109,7 @@
     </div>
   </article>
 
-  <article class="principal invertido">
+  <article class="principal invertido" data-aula="Quadro Digital">
     <div>
       <h3>Quadro Digital</h3>
       <p class="resumo">O código do professor, ao vivo, na tela de cada aluno.</p>
@@ -118,7 +126,24 @@
     </div>
   </article>
 
-  <div class="projetos">
+  <article class="principal" data-aula="Detetives do Banco de Dados">
+    <div>
+      <h3>Detetives do Banco de Dados</h3>
+      <p class="resumo">Um jogo de investigação em que as pistas são consultas SQL.</p>
+      <p>Uma caixinha some da sala, um livro nunca volta à biblioteca. Para descobrir o que houve, o aluno consulta o banco de dados da história, do primeiro SELECT às consultas que juntam várias tabelas. São sete casos em três níveis de dificuldade.</p>
+      <p>As consultas rodam de verdade, em um banco SQLite dentro do navegador, sem instalar nada e sem cadastro. A correção compara o resultado, e não o texto, então mais de uma solução é aceita.</p>
+      <p class="tecnica">JavaScript, SQL, SQLite em WebAssembly, com testes automatizados</p>
+      <p class="acoes">
+        <a class="botao" href="https://database-detective.netlify.app/">Jogar</a>
+        <a class="botao vazado" href="https://github.com/abilio-devs/database_game">Ver o código</a>
+      </p>
+    </div>
+    <div class="telas">
+      <img class="tela-larga" src="img/detetives.webp" width="1240" height="1272" alt="Tela do jogo Detetives do Banco de Dados, com uma consulta SQL, o resultado dela e as pistas presas em um quadro de cortiça">
+    </div>
+  </article>
+
+  <div class="projetos" data-aula="Outros projetos">
     <article>
       <h3>Chamada Facial</h3>
       <p>Registra a presença por reconhecimento facial, para devolver à aula o tempo da chamada. O computador da sala só captura, e um servidor na rede privada reconhece os rostos. As imagens são descartadas, e o projeto documenta os cuidados com a LGPD.</p>
@@ -131,13 +156,29 @@
       <p class="tecnica">Python, com testes automatizados</p>
       <p class="links"><a href="https://github.com/leandro-abilio/protein-translator">Ver o código</a></p>
     </article>
+    <form class="tradutor" hidden>
+      <div>
+        <label for="sequencia">Experimente o Protein Translator: digite uma sequência de DNA ou RNA</label>
+        <p id="como-traduz">Cada três letras viram um aminoácido, que é uma peça da proteína. O quadro de leitura diz em que letra a leitura começa. Os negativos leem a outra fita, de trás para a frente.</p>
+        <input id="sequencia" aria-describedby="como-traduz" type="text" value="ATGGCCATTGTAATGGGCCGCTGA" maxlength="60" spellcheck="false" autocomplete="off" autocapitalize="characters">
+        <fieldset>
+          <legend>Quadro de leitura</legend>
+          <label><input type="radio" name="quadro" value="+1" checked><span>+1</span></label><label><input type="radio" name="quadro" value="+2"><span>+2</span></label><label><input type="radio" name="quadro" value="+3"><span>+3</span></label><label><input type="radio" name="quadro" value="-1"><span>−1</span></label><label><input type="radio" name="quadro" value="-2"><span>−2</span></label><label><input type="radio" name="quadro" value="-3"><span>−3</span></label>
+        </fieldset>
+      </div>
+      <div>
+        <ol class="codons" aria-hidden="true"></ol>
+        <p class="proteina" role="status"></p>
+        <button class="mutar" type="button">Causar uma mutação</button>
+      </div>
+    </form>
   </div>
 </section>
 
 <section id="ensino" class="faixa">
   <div class="largura">
     <h2>Ensino</h2>
-    <div class="ensino-topo">
+    <div class="ensino-topo" data-aula="Livros abertos">
       <div>
         <h3>Livros abertos para o curso técnico</h3>
         <p class="resumo">Três livros e um caderno de apoio, com mais de 1.200 páginas, para ler no celular ou em PDF.</p>
@@ -145,12 +186,12 @@
         <p class="acoes"><a class="botao" href="https://abilio-devs.github.io/dds-material-didatico/">Ler os livros</a></p>
       </div>
       <ul class="capas">
-        <li><a href="https://abilio-devs.github.io/dds-material-didatico/introdutorio/"><img src="img/livro-introdutorio.webp" width="450" height="613" alt="">Lógica, eletroeletrônica e banco de dados</a></li>
-        <li><a href="https://abilio-devs.github.io/dds-material-didatico/especifico1/"><img src="img/livro-especifico1.webp" width="450" height="613" alt="">Modelagem, aplicativos e internet das coisas</a></li>
-        <li><a href="https://abilio-devs.github.io/dds-material-didatico/inovacao/"><img src="img/livro-inovacao.webp" width="450" height="613" alt="">Inovação e projeto de conclusão</a></li>
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/introdutorio/"><span class="livro"><span class="pagina" aria-hidden="true"><span>Lógica de Programação</span><span>Eletroeletrônica</span><span>Banco de Dados</span></span><img src="img/livro-introdutorio.webp" width="450" height="613" alt=""></span><span class="sobre">Lógica, eletroeletrônica e banco de dados</span></a></li>
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/especifico1/"><span class="livro"><span class="pagina" aria-hidden="true"><span>Modelagem de Sistemas</span><span>Programação de Aplicativos</span><span>Internet das Coisas</span></span><img src="img/livro-especifico1.webp" width="450" height="613" alt=""></span><span class="sobre">Modelagem, aplicativos e internet das coisas</span></a></li>
+        <li><a href="https://abilio-devs.github.io/dds-material-didatico/inovacao/"><span class="livro"><span class="pagina" aria-hidden="true"><span>Criatividade e Ideação</span><span>Modelagem de Projetos de Inovação</span><span>Prototipagem de Negócios Inovadores</span><span>Implementação de Negócios Inovadores</span></span><img src="img/livro-inovacao.webp" width="450" height="613" alt=""></span><span class="sobre">Inovação e projeto de conclusão</span></a></li>
       </ul>
     </div>
-    <div class="aulas">
+    <div class="aulas" data-aula="Em sala">
       <div>
         <h3>Em sala</h3>
         <p>Desde 2022, aulas técnicas no SENAI-ES em Biotecnologia, Eletrotécnica e, em 2026, Desenvolvimento de Sistemas, com lógica de programação e banco de dados.</p>
@@ -170,7 +211,7 @@
 <section id="trajetoria" class="largura">
   <h2>Trajetória</h2>
   <div class="colunas">
-    <div>
+    <div data-aula="Experiência">
       <h3>Experiência</h3>
       <ol class="linha">
         <li>
@@ -190,7 +231,7 @@
         </li>
       </ol>
     </div>
-    <div>
+    <div data-aula="Formação">
       <h3>Formação</h3>
       <ul class="simples">
         <li><strong>Análise e Desenvolvimento de Sistemas</strong>, tecnologia, Estácio, em andamento</li>
@@ -213,7 +254,7 @@
 </main>
 
 <footer id="contato" class="quadro contato">
-  <div class="largura">
+  <div class="largura" data-aula="Contato">
     <h2>Vamos conversar</h2>
     <p class="intro">Converso sobre vagas em desenvolvimento de software e projetos de ensino de tecnologia. Se o seu problema mistura os dois, melhor ainda. Moro na Grande Vitória, no Espírito Santo.</p>
     <p class="email"><a href="mailto:leandroabiliosilva@gmail.com">leandroabiliosilva@gmail.com</a></p>
@@ -226,6 +267,19 @@
     <p class="aviso" role="status" aria-live="polite"></p>
   </div>
 </footer>
+
+<div class="barra execucao" hidden>
+  <p role="status"></p>
+  <button class="continuar" type="button">Próximo passo</button>
+  <button class="parar" type="button">Parar</button>
+</div>
+<div class="barra aula" role="group" aria-label="Modo aula" hidden>
+  <p role="status"></p>
+  <p class="dica">Setas mudam, Esc sai</p>
+  <button class="voltar" type="button">Anterior</button>
+  <button class="avancar" type="button">Próximo</button>
+  <button class="sair" type="button">Sair</button>
+</div>
 <script src="script.js" defer></script>
 </body>
 </html>
