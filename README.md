@@ -26,3 +26,5 @@ Abra o `index.html` no navegador ou rode `python -m http.server 8000` e acesse h
 ## Publicação
 
 O GitHub Pages publica o que está na branch `main`.
+
+Ao mudar `style.css` ou `script.js`, aumente o número em `?v=` no `index.html`. Sem isso, quem já visitou o site pode ver a página nova com o estilo antigo por alguns minutos.
