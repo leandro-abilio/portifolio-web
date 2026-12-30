@@ -56,7 +56,7 @@ const programa = (() => {
     const rotulo = { parado: 'Executar', 'na-secao': 'De novo', fim: 'De novo' }[novo];
     const texto = $('text', inicio);
     texto.textContent = rotulo || 'Início';
-    texto.setAttribute('x', rotulo ? 240 : 230);
+    texto.setAttribute('x', rotulo ? 250 : 240);
     inicio.setAttribute('aria-disabled', String(!rotulo));
     inicio.setAttribute('aria-label', rotulo ? `${rotulo === 'Executar' ? 'Executar' : 'Executar de novo'} o fluxograma` : 'Fluxograma em execução');
   }
@@ -78,7 +78,7 @@ const programa = (() => {
     mudarEstado('parado');
   }
 
-  // Leva a ficha amarela de uma ponta à outra do fio.
+  // Leva a ficha dourada de uma ponta à outra do fio.
   function percorrer(seletor) {
     const fio = $(seletor, fluxo);
     const total = fio.getTotalLength();
