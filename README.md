@@ -14,9 +14,9 @@ HTML, CSS e um script pequeno, sem framework e sem etapa de build. A fonte Atkin
 | --- | --- |
 | `index.html` | Todo o conteúdo |
 | `style.css` | Cores, layout e versão para celular |
-| `script.js` | Botão "Copiar e-mail" |
+| `script.js` | Fluxograma executável, tradutor de DNA, linha da trajetória, modo aula e botão "Copiar e-mail" |
 | `cv-leandro-abilio.pdf` | Currículo dos botões "Baixar currículo" |
-| `img/` | Telas do Flux Code e do Quadro Digital e capas dos livros |
+| `img/` | Telas do Flux Code, do Quadro Digital e do Detetives do Banco de Dados e capas dos livros |
 | `og-image.png` | Imagem que aparece ao compartilhar o link |
 
 ## Ver no computador
@@ -26,3 +26,5 @@ Abra o `index.html` no navegador ou rode `python -m http.server 8000` e acesse h
 ## Publicação
 
 O GitHub Pages publica o que está na branch `main`.
+
+Ao mudar `style.css` ou `script.js`, aumente o número em `?v=` no `index.html`. Sem isso, quem já visitou o site pode ver a página nova com o estilo antigo por alguns minutos.
